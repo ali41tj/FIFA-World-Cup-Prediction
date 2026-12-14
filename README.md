@@ -101,6 +101,3 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
     with the intended dataset and checking the class distribution and
     date ranges.
 
-## Author
-
-Add your name and GitHub profile here.
